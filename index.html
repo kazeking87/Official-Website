@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d2b">
+<meta name="description" content="Minecraftサーバー「ざらめ鯖」の公式サイトです。現在開発中。サーバーの最新情報、公開のお知らせ、参加方法を掲載します。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ざらめ鯖 | Official Minecraft Server">
+<meta property="og:description" content="Minecraftサーバー「ざらめ鯖」公式サイト。現在開発中です。">
+<meta name="format-detection" content="telephone=no">
+<title>ざらめ鯖 | Official Minecraft Server</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#172633;--muted:#61717d;--blue:#397da8;--blue2:#9ed7ed;--pale:#e9f3f5;
+ --paper:#f7f8f5;--white:#fff;--line:#d9e1df;--dark:#101d2b;--green:#dcebe3;
+ --sans:"BIZ UDPGothic","Noto Sans JP",sans-serif;
+ --round:"M PLUS Rounded 1c",sans-serif;
+ --display:"Outfit","Space Grotesk",sans-serif;
+}
+*{box-sizing:border-box}
+button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid #397da8;outline-offset:3px}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.9;overflow-x:hidden}
+a{color:inherit}
+.wrap{width:min(1040px,91%);margin:auto}
+::selection{background:#b9e2ef;color:#142b3a}
+header{height:68px;background:#ffffffed;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30;backdrop-filter:blur(12px)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:var(--round);font-size:1.12rem;font-weight:800;letter-spacing:.07em;text-decoration:none}
+.brand span{color:var(--blue)}
+nav{display:flex;gap:22px;align-items:center}
+nav a{font-size:.84rem;font-weight:700;color:#53616a;text-decoration:none;transition:color .2s}
+nav a:hover{color:var(--blue)}
+nav .nav-discord{background:var(--dark);color:white;padding:7px 14px;border-radius:3px}
+.hero{position:relative;isolation:isolate;min-height:550px;background:#dfeaed;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid #cad8d8}
+.hero:before{content:"";position:absolute;z-index:-2;inset:0;background:
+ radial-gradient(ellipse at 78% 22%,#ffffffa8 0 7%,transparent 25%),
+ radial-gradient(ellipse at 90% 75%,#9fc5c866 0 12%,transparent 35%),
+ linear-gradient(115deg,#dce9e8,#eef3ed 56%,#c9dce0)}
+.hero:after{content:"";position:absolute;z-index:-1;width:560px;height:560px;border:1px solid #648da033;border-radius:50%;right:-120px;top:-70px;box-shadow:0 0 0 35px #648da00a,0 0 0 75px #648da008;animation:orbit 28s linear infinite}
+.hero-inner{padding:76px 0;position:relative}
+.hero-label{font-family:var(--display);font-size:.76rem;letter-spacing:.22em;font-weight:700;color:#496b7e;animation:fadeUp .7s both}
+.hero h1{font-family:var(--round);font-size:clamp(3.2rem,8vw,6rem);line-height:1.25;letter-spacing:.08em;margin:13px 0 15px;font-weight:900;animation:fadeUp .8s .1s both}
+.hero h1 .accent{display:inline-block;color:#397da8;animation:titleFloat 4s ease-in-out infinite}
+.hero-copy{font-family:var(--round);font-size:1.03rem;color:#435661;max-width:610px;animation:fadeUp .8s .2s both}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;animation:fadeUp .8s .3s both}
+.meta-pill{font-family:var(--display);font-size:.73rem;letter-spacing:.09em;border:1px solid #8daab0;background:#ffffff70;color:#36596a;padding:5px 12px;border-radius:2px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;animation:fadeUp .8s .4s both}
+.btn{display:inline-block;text-decoration:none;background:var(--dark);color:#fff;padding:10px 19px;font-family:var(--round);font-size:.88rem;font-weight:700;border:1px solid var(--dark);transition:transform .22s,background .22s,box-shadow .22s}
+.btn:hover{transform:translateY(-4px);background:#2e6488;box-shadow:0 9px 20px #1b415329}
+.btn.outline{background:transparent;color:var(--dark);border-color:#78929b}
+.hero-side{position:absolute;right:4%;bottom:34px;font-family:var(--display);font-size:.72rem;letter-spacing:.2em;color:#6c8791;writing-mode:vertical-rl}
+.scroll-cue{position:absolute;bottom:0;left:50%;height:54px;width:1px;background:#8ba5ad;transform-origin:top;animation:scrollLine 1.8s ease-in-out infinite}
+.section{padding:66px 0;border-bottom:1px solid var(--line)}
+.section-head{margin-bottom:25px}
+.section-index{font-family:var(--display);font-size:.75rem;letter-spacing:.2em;color:var(--blue);font-weight:700}
+.section-head h2{font-family:var(--round);font-size:clamp(1.55rem,4vw,2.15rem);font-weight:800;letter-spacing:.04em;margin:0}
+.section-head p{font-size:.9rem;color:var(--muted);margin:3px 0 0}
+.about-copy{max-width:780px;font-size:.96rem}
+.about-copy p{margin:0 0 10px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:26px}
+.fact{padding:17px 20px 17px 0}
+.fact+.fact{border-left:1px solid var(--line);padding-left:20px}
+.fact small{display:block;font-family:var(--display);font-size:.7rem;letter-spacing:.1em;color:var(--blue);font-weight:700}
+.fact b{font-family:var(--round);font-size:.94rem}
+.fact span{display:block;color:var(--muted);font-size:.81rem}
+.join-section{background:#edf2f1}
+.join-box{background:white;border:1px solid var(--line);padding:24px;box-shadow:0 12px 30px #1c39400b}
+.status{background:#f7f3e8;border-left:3px solid #b79a58;padding:10px 14px;color:#645638;font-size:.88rem;margin-bottom:20px}
+.tabs{display:flex;gap:8px;margin-bottom:20px}
+.tabs button{font-family:var(--round);font-size:.88rem;font-weight:700;padding:10px 19px;border:1px solid #cbd7d8;background:#f5f7f6;color:#40515b;cursor:pointer;transition:.2s}
+.tabs button:hover{border-color:var(--blue)}
+.tabs button[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:white}
+.guide{display:none;animation:fadeUp .35s both}
+.guide.active{display:block}
+.guide h3{font-family:var(--round);font-size:1.18rem;margin:0 0 10px}
+.steps{counter-reset:step;list-style:none;padding:0;margin:0;max-width:800px}
+.steps li{counter-increment:step;position:relative;padding:8px 0 8px 46px;border-bottom:1px solid #edf0ee;font-size:.91rem}
+.steps li:before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:8px;color:var(--blue);font-family:var(--display);font-size:.8rem;font-weight:700}
+.server-data{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.data{background:#f3f6f5;border:1px solid #e1e8e5;padding:12px 14px}
+.data small{display:block;font-family:var(--display);font-size:.7rem;letter-spacing:.09em;color:var(--muted)}
+.data b{font-family:var(--round);font-size:.98rem}
+.pending{color:#8a6c2c}
+.note{font-size:.83rem;color:var(--muted);margin:12px 0 0}
+.help-link{display:inline-block;margin-top:14px;color:var(--blue);font-size:.88rem;font-weight:700}
+.news-list{border-top:1px solid var(--line)}
+.news-item{width:100%;display:grid;grid-template-columns:130px 1fr auto;align-items:center;gap:15px;padding:17px 12px;border:0;border-bottom:1px solid var(--line);background:transparent;text-align:left;color:inherit;font:inherit;cursor:pointer;transition:background .2s,padding .2s}
+.news-item:hover,.news-item:focus-visible{background:#edf3f2;padding-left:18px;outline:none}
+.news-date{font-family:var(--display);font-size:.73rem;letter-spacing:.08em;color:var(--blue);font-weight:700}
+.news-item h3{font-family:var(--round);font-size:.98rem;margin:0 0 3px}
+.news-item p{font-size:.86rem;color:var(--muted);margin:0}
+.news-open{font-family:var(--round);font-size:.78rem;color:var(--blue);font-weight:700;white-space:nowrap}
+.news-modal{width:min(620px,calc(100% - 30px));max-height:82vh;overflow:auto;border:1px solid var(--line);padding:0;background:var(--paper);color:var(--ink);box-shadow:0 24px 80px #10202d45}
+.news-modal::backdrop{background:#101d2b99;backdrop-filter:blur(4px)}
+.modal-head{padding:20px 24px;background:#e8f0ef;border-bottom:1px solid var(--line)}
+.modal-date{font:700 .72rem var(--display);letter-spacing:.12em;color:var(--blue)}
+.modal-head h2{font:800 1.25rem var(--round);margin:5px 0 0}
+.modal-body{padding:22px 24px}
+.modal-body p{font-size:.92rem;margin:0 0 12px}
+.modal-close{display:block;margin:0 24px 22px auto;border:1px solid var(--dark);background:var(--dark);color:#fff;padding:9px 18px;font:700 .85rem var(--round);cursor:pointer}
+.dev-label{display:inline-block;margin-top:10px;padding:3px 9px;background:#f7f0df;color:#80652f;font:700 .72rem var(--round);letter-spacing:.04em}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+.rule{padding:15px 0;border-top:1px solid var(--line)}
+.rule b{font-family:var(--round);font-size:.9rem}
+.rule p{font-size:.84rem;color:var(--muted);margin:3px 0 0}
+.faq{max-width:850px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:14px 2px}
+summary{font-family:var(--round);font-weight:700;font-size:.9rem;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";font-family:var(--display);font-size:1.2rem;color:var(--blue);transition:transform .2s}
+details[open] summary:after{content:"−";transform:rotate(180deg)}
+details p{font-size:.86rem;color:var(--muted);margin:9px 0 0;animation:fadeUp .25s both}
+.discord-panel{background:#e5eded;padding:27px 25px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.discord-panel h2{font-family:var(--round);font-size:1.3rem;margin:0}
+.discord-panel p{font-size:.86rem;color:var(--muted);margin:4px 0 0}
+footer{padding:22px 0;color:#6b777b;font-size:.78rem}
+.footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes titleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes scrollLine{0%{transform:scaleY(.25);transform-origin:top;opacity:.4}50%{transform:scaleY(1);transform-origin:top;opacity:1}100%{transform:scaleY(.2);transform-origin:bottom;opacity:.4}}
+@media(max-width:760px){
+ header{height:auto}
+ .nav{padding:10px 0 12px;align-items:flex-start;flex-direction:column;gap:7px}
+ nav{width:100%;gap:8px 15px;flex-wrap:wrap}
+ nav a{font-size:.78rem;line-height:1.7}
+ nav .nav-discord{padding:3px 10px}
+ .hero{min-height:470px}
+ .hero-inner{padding:56px 0 68px}
+ .hero-side{display:none}
+ .section{padding:48px 0}
+ .facts{grid-template-columns:1fr}
+ .fact{padding:12px 0}
+ .fact+.fact{border-left:0;border-top:1px solid var(--line);padding-left:0}
+ .rules{grid-template-columns:1fr}
+ .server-data{grid-template-columns:1fr}
+ .news-item{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:15px 8px}
+ .news-date{grid-column:1/-1}
+ .news-item>span:nth-child(2){min-width:0}
+ .news-open{font-size:.72rem}
+ .discord-panel{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:480px){
+ .wrap{width:calc(100% - 32px)}
+ body{font-size:15px;line-height:1.8}
+ .brand{font-size:1.05rem}
+ nav{gap:6px 12px}
+ nav a{font-size:.74rem}
+ .hero{min-height:440px}
+ .hero-inner{padding:48px 0 60px}
+ .hero-label{font-size:.64rem;letter-spacing:.14em}
+ .hero h1{font-size:clamp(2.65rem,13vw,4rem);letter-spacing:.025em;line-height:1.18;overflow-wrap:anywhere}
+ .hero-copy{font-size:.92rem}
+ .hero-meta{gap:7px;margin-top:19px}
+ .meta-pill{font-size:.65rem;padding:4px 8px}
+ .hero-actions{gap:8px}
+ .btn{min-height:44px;padding:10px 14px;font-size:.82rem}
+ .section{padding:40px 0}
+ .section-head{margin-bottom:20px}
+ .section-head h2{font-size:1.55rem}
+ .join-box{padding:16px}
+ .tabs{gap:7px}
+ .tabs button{flex:1;min-height:44px;padding:9px 8px;font-size:.8rem}
+ .steps li{padding-left:38px;font-size:.86rem}
+ .news-item{grid-template-columns:minmax(0,1fr);gap:4px;padding:14px 8px}
+ .news-date{grid-column:auto}
+ .news-open{justify-self:start;margin-top:4px}
+ .news-modal{width:calc(100% - 20px);max-height:88vh}
+ .modal-head{padding:17px 18px}
+ .modal-body{padding:18px}
+ .modal-close{min-height:44px;margin:0 18px 18px;padding:9px 16px}
+ .discord-panel{padding:22px 18px}
+ footer{font-size:.72rem;line-height:1.7}
+}
+@media(max-width:360px){
+ .hero h1{font-size:2.5rem}
+ nav{column-gap:9px}
+ .meta-pill{font-size:.61rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="brand" href="#">ざらめ<span>鯖</span></a>
+ <nav aria-label="メインメニュー">
+  <a href="#about">サーバー紹介</a><a href="#join">参加方法</a><a href="#news">お知らせ</a><a href="#rules">ルール</a><a href="#faq">FAQ</a><a class="nav-discord" href="https://discord.gg/WnwFMRYKCv" target="_blank" rel="noopener">Discord ↗</a>
+ </nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-inner">
+ <div class="hero-label">MINECRAFT MULTIPLAYER SERVER</div>
+ <h1>ざらめ<span class="accent">鯖</span></h1>
+ <div class="hero-copy">Java版・統合版に対応予定のMinecraftサーバーです。<br>現在はサーバー公開に向けて開発を進めています。</div>
+ <div class="hero-meta"><span class="meta-pill">JAVA EDITION</span><span class="meta-pill">BEDROCK EDITION</span><span class="meta-pill">CROSS PLAY</span><span class="meta-pill">IN DEVELOPMENT</span></div>
+ <div class="hero-actions"><a class="btn" href="#join">参加方法を見る</a><a class="btn outline" href="https://discord.gg/WnwFMRYKCv" target="_blank" rel="noopener">公式Discord</a></div>
+ <div class="hero-side">WELCOME TO ZARAME SERVER</div>
+</div><div class="scroll-cue" aria-hidden="true"></div></section>
+
+<section class="section reveal" id="about"><div class="wrap">
+ <div class="section-head"><div class="section-index">01 / ABOUT</div><h2>ざらめ鯖について</h2><p>サーバーの基本情報</p></div>
+ <div class="about-copy"><p>ざらめ鯖は、Minecraft Java版と統合版（BE）のクロスプレイに対応する予定のマルチサーバーです。</p><p>現在は開発中です。サーバーの公開日や接続情報はまだ決まっていないため、決まり次第この公式サイトとDiscordでお知らせします。</p><span class="dev-label">現在のステータス：開発中</span></div>
+ <div class="facts"><div class="fact"><small>EDITION</small><b>Java版 / 統合版</b><span>クロスプレイ対応</span></div><div class="fact"><small>STATUS</small><b>開発中</b><span>公開に向けて準備しています</span></div><div class="fact"><small>COMMUNITY</small><b>公式Discord</b><span>お知らせ・お問い合わせ</span></div></div>
+</div></section>
+
+<section class="section join-section reveal" id="join"><div class="wrap">
+ <div class="section-head"><div class="section-index">02 / HOW TO JOIN</div><h2>参加方法</h2><p>お使いのMinecraftに合わせて、手順を確認してください。</p></div>
+ <div class="join-box">
+  <div class="status"><b>現在の状況：</b>ざらめ鯖は開発中です。まだサーバーには参加できません。公開日・接続情報が決まり次第、このページで案内します。</div>
+  <div class="tabs" role="group" aria-label="エディションを選択"><button id="javaBtn" aria-pressed="true" onclick="switchEdition('java')">Java版（PC）</button><button id="beBtn" aria-pressed="false" onclick="switchEdition('be')">統合版（BE）</button></div>
+  <div class="guide active" id="javaGuide"><h3>Java版で参加する</h3><ol class="steps"><li>Minecraft Java版を起動します。</li><li>タイトル画面で「マルチプレイ」を選びます。</li><li>「サーバーを追加」をクリックします。</li><li>サーバー名に「ざらめ鯖」、サーバーアドレスに公開されたアドレスを入力します。</li><li>「完了」を押し、一覧からざらめ鯖を選んで接続します。</li></ol><div class="server-data"><div class="data"><small>SERVER ADDRESS</small><b class="pending">公開準備中</b></div><div class="data"><small>VERSION</small><b class="pending">確認中</b></div></div></div>
+  <div class="guide" id="beGuide"><h3>統合版（BE）で参加する</h3><ol class="steps"><li>Minecraftを起動し、「プレイ」を選びます。</li><li>「サーバー」タブを開きます。</li><li>「サーバーを追加」を選びます。</li><li>サーバー名・アドレス・ポートを入力して保存します。</li><li>サーバー一覧からざらめ鯖を選んで接続します。</li></ol><div class="server-data"><div class="data"><small>SERVER ADDRESS</small><b class="pending">公開準備中</b></div><div class="data"><small>PORT</small><b class="pending">公開準備中</b></div></div><p class="note">スマートフォン・タブレット・Windowsなどから参加できます。ゲーム機では接続方法が異なる場合があります。</p></div>
+  <p class="note">接続できない場合は、エディション・バージョン・入力内容を確認してください。</p>
+  <a class="help-link" href="https://discord.gg/WnwFMRYKCv" target="_blank" rel="noopener">解決しない場合は公式Discordへ →</a>
+ </div>
+</div></section>
+
+<section class="section reveal" id="news"><div class="wrap">
+ <div class="section-head"><div class="section-index">03 / NEWS</div><h2>お知らせ</h2><p>運営からの案内</p></div>
+ <div class="news-list">
+  <button class="news-item" type="button" onclick="openNews('development')"><span class="news-date">DEVELOPMENT</span><span><h3>ざらめ鯖は現在開発中です</h3><p>サーバー公開に向けて準備を進めています。</p></span><span class="news-open">詳しく見る ↗</span></button>
+  <button class="news-item" type="button" onclick="openNews('connection')"><span class="news-date">SERVER INFO</span><span><h3>サーバー接続情報について</h3><p>アドレス・ポートなどは公開時にお知らせします。</p></span><span class="news-open">詳しく見る ↗</span></button>
+  <button class="news-item" type="button" onclick="openNews('discord')"><span class="news-date">COMMUNITY</span><span><h3>公式Discordについて</h3><p>最新情報や質問は公式Discordでも確認できます。</p></span><span class="news-open">詳しく見る ↗</span></button>
+ </div>
+</div></section>
+
+<dialog class="news-modal" id="newsModal" aria-labelledby="modalTitle">
+ <div class="modal-head"><div class="modal-date" id="modalDate">NEWS</div><h2 id="modalTitle">お知らせ</h2></div>
+ <div class="modal-body" id="modalBody"></div>
+ <button class="modal-close" type="button" onclick="closeNews()">閉じる</button>
+</dialog>
+
+<section class="section reveal" id="rules"><div class="wrap">
+ <div class="section-head"><div class="section-index">04 / RULES</div><h2>サーバールール</h2><p>みんなが気持ちよく遊ぶために、基本的なルールを守ってください。</p></div>
+ <div class="rules"><article class="rule"><b>他のプレイヤーへの迷惑行為をしない</b><p>暴言、嫌がらせなど、他の人が困る行為は禁止です。</p></article><article class="rule"><b>他人の建築・アイテムを大切にする</b><p>許可なく壊したり、持ち去ったりしないでください。</p></article><article class="rule"><b>不正なプレイをしない</b><p>チートなど、公平なプレイを損なう行為は禁止です。</p></article><article class="rule"><b>運営からの案内を確認する</b><p>サーバー内やDiscordで案内されるルールも確認してください。</p></article></div>
+</div></section>
+
+<section class="section reveal" id="faq"><div class="wrap">
+ <div class="section-head"><div class="section-index">05 / FAQ</div><h2>よくある質問</h2><p>参加前・参加中に困ったときはこちら。</p></div>
+ <div class="faq"><details><summary>Java版と統合版で一緒に遊べますか？</summary><p>Java版と統合版の両方に対応する予定です。現在は開発中のため、対応状況の詳細は公開時にお知らせします。</p></details><details><summary>サーバーアドレスはどこで確認できますか？</summary><p>接続情報は現在準備中です。公開後、このページに掲載します。</p></details><details><summary>参加できない場合はどうすればいいですか？</summary><p>エディション、バージョン、アドレス、ポートを確認してください。それでも接続できない場合は、表示されたエラーと使用しているエディションを添えてDiscordで質問してください。</p></details><details><summary>最新のお知らせはどこで見られますか？</summary><p>この公式サイトと公式Discordで案内します。</p></details></div>
+</div></section>
+
+<section class="section reveal"><div class="wrap"><div class="discord-panel"><div><h2>公式Discord</h2><p>サーバーのお知らせや質問はこちらで確認できます。</p></div><a class="btn" href="https://discord.gg/WnwFMRYKCv" target="_blank" rel="noopener">Discordを開く ↗</a></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© ざらめ鯖</span><span>MinecraftはMojang StudiosおよびMicrosoftの商標です。本サーバーは公式とは関係ありません。</span></div></footer>
+<script>
+function switchEdition(which){
+ const java=which==='java';
+ document.getElementById('javaGuide').classList.toggle('active',java);
+ document.getElementById('beGuide').classList.toggle('active',!java);
+ document.getElementById('javaBtn').setAttribute('aria-pressed',String(java));
+ document.getElementById('beBtn').setAttribute('aria-pressed',String(!java));
+}
+const newsContent={
+ development:{
+  date:'DEVELOPMENT',
+  title:'ざらめ鯖は現在開発中です',
+  body:'<p>現在、ざらめ鯖は皆さんに遊んでもらえるように、サーバー環境やゲーム内機能などの準備を進めています。</p><p>そのため、現時点ではサーバーに参加することはできません。公開日についても、まだ確定していません。</p><p>進捗や公開に関する情報は、決まり次第この公式サイトと公式Discordでお知らせします。</p>'
+ },
+ connection:{
+  date:'SERVER INFO',
+  title:'サーバー接続情報について',
+  body:'<p>サーバーアドレス、統合版のポート、対応バージョンなどの接続情報は、現在準備中です。</p><p>情報が確定する前に誤った内容を案内しないよう、公開までは掲載を控えています。公開時には参加方法のページを更新します。</p>'
+ },
+ discord:{
+  date:'COMMUNITY',
+  title:'公式Discordについて',
+  body:'<p>公式Discordでは、ざらめ鯖に関するお知らせや質問などを確認できます。</p><p>最新の案内を受け取りたい方は、公式Discordに参加してください。</p><p><a class="help-link" href="https://discord.gg/WnwFMRYKCv" target="_blank" rel="noopener">公式Discordを開く ↗</a></p>'
+ }
+};
+function openNews(key){
+ const item=newsContent[key];
+ if(!item)return;
+ document.getElementById('modalDate').textContent=item.date;
+ document.getElementById('modalTitle').textContent=item.title;
+ document.getElementById('modalBody').innerHTML=item.body;
+ document.getElementById('newsModal').showModal();
+}
+function closeNews(){document.getElementById('newsModal').close();}
+document.getElementById('newsModal').addEventListener('click',event=>{
+ if(event.target===event.currentTarget)closeNews();
+});
+const revealItems=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting){
+    entry.target.classList.add('visible');
+    observer.unobserve(entry.target);
+   }
+  });
+ },{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+ revealItems.forEach(el=>observer.observe(el));
+}else{
+ revealItems.forEach(el=>el.classList.add('visible'));
+}
+</script>
+</body>
+</html>
